@@ -119,7 +119,8 @@ class ImageClassifier:
         Args:
             model_path (Union[str, Path]): Path to the trained model checkpoint
             device (Optional[Union[str, torch.device]]): Device to run inference on.
-                If None, automatically selects CUDA if available, else CPU.
+                If None or "auto", automatically selects CUDA if available, else CPU.
+                Other options: "cuda", "cpu", or a torch.device object.
             class_names (Optional[List[str]]): List of class names. If None, uses
                 ['nonmedical', 'medical'] for binary classification.
             num_classes (int): Number of classes in the model (default: 2)
@@ -130,7 +131,7 @@ class ImageClassifier:
         self.confidence_threshold = confidence_threshold
         
         # Set up device
-        if device is None:
+        if device is None or device == "auto":
             self.device = torch.device('cuda' if torch.cuda.is_available() else 'cpu')
         elif isinstance(device, str):
             self.device = torch.device(device)
