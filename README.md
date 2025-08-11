@@ -22,7 +22,7 @@ A machine learning classifier to distinguish between medical and non-medical tex
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/<username>/medical-vs-nonmedical-classifier.git
+git clone https://github.com/Harshawardhan2209/medical-vs-nonmedical-classifier.git
 cd medical-vs-nonmedical-classifier
 ```
 
@@ -51,9 +51,6 @@ This project uses several code quality tools:
 
 These are automatically run via pre-commit hooks before each commit.
 
-## Usage
-
-[Add usage instructions here]
 
 ## Contributing
 
@@ -63,6 +60,4 @@ These are automatically run via pre-commit hooks before each commit.
 4. Run tests and linting
 5. Submit a pull request
 
-## License
 
-[Add license information here]

@@ -7,15 +7,15 @@ ARG VCS_REF
 ARG VERSION=0.1.0
 
 # Add metadata labels
-LABEL maintainer="Your Name <your.email@example.com>" \
+LABEL maintainer="Harsh Patare <harshvardhanpatare@gmail.com>" \
       org.opencontainers.image.title="Medical vs Non-Medical Classifier" \
       org.opencontainers.image.description="Image classification system to distinguish medical from non-medical images" \
       org.opencontainers.image.version="${VERSION}" \
       org.opencontainers.image.created="${BUILD_DATE}" \
       org.opencontainers.image.revision="${VCS_REF}" \
-      org.opencontainers.image.url="https://github.com/yourusername/medical-vs-nonmedical-classifier" \
-      org.opencontainers.image.source="https://github.com/yourusername/medical-vs-nonmedical-classifier" \
-      org.opencontainers.image.vendor="Your Organization" \
+      org.opencontainers.image.url="https://github.com/Harshawardhan2209/medical-vs-nonmedical-classifier" \
+      org.opencontainers.image.source="https://github.com/Harshawardhan2209/medical-vs-nonmedical-classifier" \
+      org.opencontainers.image.vendor="Harsh Patare" \
       org.opencontainers.image.licenses="MIT"
 
 # Set environment variables
@@ -105,7 +105,7 @@ ARG VCS_REF
 ARG VERSION=0.1.0
 
 # Add metadata labels
-LABEL maintainer="Your Name <your.email@example.com>" \
+LABEL maintainer="Harsh Patare <harshvardhanpatare@gmail.com>" \
       org.opencontainers.image.title="Medical vs Non-Medical Classifier" \
       org.opencontainers.image.description="Image classification system to distinguish medical from non-medical images" \
       org.opencontainers.image.version="${VERSION}" \
